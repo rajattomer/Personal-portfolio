@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style1.css">
+    <script src="https://kit.fontawesome.com/20a26dc307.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="c:\Users\rajat\Documents\LOGO.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Web Developer</p>
+                <h1>Hi, I'am <span>Rajat</span><br> Kumar Tomer </h1>
+               
+            </div>
+        </div>
+    </div>
+    <!--About-->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="d:\phone data\Instagram\IMG_20230211_084620_188.jpg" alt="">
+                </div>
+                <div class="about-col-2"> 
+                    <h1 class="sub-title">About Me</h1>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links"onclick="opentab('education')">Education</p>
+                        <p class="tab-links"onclick="opentab('experience')">Experience</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Web Development </span><br>HTML,CSS,JavaScript,React.JS</li>
+                            <li><span>Programming Languages </span><br>Java, Python</li>
+                            <li><span>Database </span><br>MySQL, MongoDB</li>
+                            <li><span>Soft Skills </span><br>Analytical thinking, Team player, Attention to detail</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Raj Kumar Goel Institute of Technology - 2026</span><br>B.Tech - Information Technology</li>
+                            <li><span>Kendriya Vidyalaya No.2 AFS. Hindon  - 2022 </span><br>Class-12 (79%)</li>
+                            <li><span>Kendriya Vidyalaya No.2 AFS. Hindon  -2020 </span><br>Class-10 (92.8%)</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Internship: July 2025 - August 2025 </span><br>Internship at Edunet Foundation in association with Shell India and AICTE under Skills4Future program. <br>The Internship was based on Artificial Inteligence and Data Analytics focused on Green Skills. <br>Worked on the project titled "EV Demand/Charge prediction".</li>
+                            <li><span>Internship: July 2025 - September 2025 </span><br>Internship at Jyesta Corporate Entity in Web Development. <br>Worked on real world fullstack web development projects.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </div>
+
+    <!----------------SERVICES------------------------>
+    <div id="services">
+        <div class="container"></div>
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Development</h2>
+                <p>I specialize in web development, building clean, responsive, and optimized websites that deliver a seamless user experience. <br>From simple landing pages to dynamic web apps, I help bring ideas to life online.</p>
+                <a href="#">learn more</a>
+            </div>
+             <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2>Software Development</h2>
+                <p> I develop efficient and reliable software solutions, from desktop applications to backend systems, ensuring scalability and real-world usability.</p>
+                <a href="#">learn more</a>
+            </div>
+             <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>Software Testing</h2>
+                <p>I apply problem-solving and algorithmic thinking to test, debug, and optimize software, ensuring efficiency, scalability, and reliability.</p>
+                <a href="#">learn more</a>
+            </div>
+        </div>
+   </div>
+
+   <!--------------portfoloio--------------->
+   <div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="c:\Users\rajat\Documents\weatherPortfolio2.jpg" alt="photu">
+                <div class="layer">
+                    <h3>Weatherly</h3>
+                    <p>The website that gives weather information of cities all over the world. <br> It uses API to fetch the weather information.</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+             <div class="work">
+                <img src="c:\Users\rajat\Desktop\yoyo.jpg" alt="a pic">
+                <div class="layer">
+                    <h3>Library Management System</h3>
+                    <p>The website that gives delails about library books and handles the book issue and return. <br> It has the database about the books, authors and type of books</p>
+                    <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+    </div>
+   </div>
+
+   <!-- ----------------CONTACT------------------>
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>rajatkumartomer2@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>+91 8826587509</p>
+                    <div class="social-icons">
+                        <a href="https://github.com/rajattomer"> <i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/rajat-kumar-tomer/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+
+
+                <a href="c:\Users\rajat\Documents\GOALS (AutoRecovered).docx" download class="btn btn2">Download CV</a>    
+
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Mail" required>
+                        <textarea name="Message" id="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright - Rajat Kumat Tomer. <br>Made with <span>&hearts;</span> </p>
+        </div>
+    </div>
+
+   
+   
+   <script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents")
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab")
+    }
+
+   </script> 
+   <script>
+    var sidemenu= document.getElementById("sidemenu");
+    function openmenu(){
+        sidemenu.style.right= "0";
+    }
+    function closemenu(){
+        sidemenu.style.right = "-200px";
+    }
+   </script>
+</body>
+</html>
